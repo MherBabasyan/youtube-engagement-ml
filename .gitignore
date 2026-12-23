@@ -1,0 +1,7 @@
+.env
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+refresh_*/
+
+.notebook_packages/

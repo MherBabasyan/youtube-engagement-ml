@@ -1,0 +1,62 @@
+{
+  "Football": [
+    "FIFA",
+    "UEFA",
+    "premierleague",
+    "FCBarcelona",
+    "realmadrid",
+    "ManCity",
+    "LiverpoolFC",
+    "bundesliga",
+    "arsenal",
+    "chelseafc"
+  ],
+  "Cooking": [
+    "Gordonramsay",
+    "BingingwithBabish",
+    "JoshuaWeissman",
+    "JamieOliver",
+    "foodwishes",
+    "SortedFood",
+    "PreppyKitchen",
+    "NickDiGiovanni",
+    "EthanChlebowski",
+    "Bonappetit"
+  ],
+  "Gaming": [
+    "MrBeastGaming",
+    "markiplier",
+    "jacksepticeye",
+    "DanTDM",
+    "dream",
+    "Aphmau",
+    "SSundee",
+    "TypicalGamer",
+    "LazarBeam",
+    "AliA"
+  ],
+  "Comedy": [
+    "SaturdayNightLive",
+    "KeyAndPeele",
+    "ComedyCentral",
+    "standup",
+    "TheDailyShow",
+    "teamcoco",
+    "DryBarComedy",
+    "FoilArmsAndHog",
+    "RyanGeorge",
+    "StevenHe"
+  ],
+  "Music": [
+    "TaylorSwift",
+    "EdSheeran",
+    "ArianaGrande",
+    "TheWeeknd",
+    "BillieEilish",
+    "BrunoMars",
+    "DuaLipa",
+    "ImagineDragons",
+    "Coldplay",
+    "JustinBieber"
+  ]
+}

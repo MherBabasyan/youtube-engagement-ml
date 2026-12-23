@@ -1,0 +1,1051 @@
+﻿model,split,actual,predicted,count
+Baseline,train,Comedy,Comedy,112
+Baseline,train,Comedy,Cooking,0
+Baseline,train,Comedy,Football,0
+Baseline,train,Comedy,Gaming,0
+Baseline,train,Comedy,Music,0
+Baseline,train,Cooking,Comedy,112
+Baseline,train,Cooking,Cooking,0
+Baseline,train,Cooking,Football,0
+Baseline,train,Cooking,Gaming,0
+Baseline,train,Cooking,Music,0
+Baseline,train,Football,Comedy,112
+Baseline,train,Football,Cooking,0
+Baseline,train,Football,Football,0
+Baseline,train,Football,Gaming,0
+Baseline,train,Football,Music,0
+Baseline,train,Gaming,Comedy,112
+Baseline,train,Gaming,Cooking,0
+Baseline,train,Gaming,Football,0
+Baseline,train,Gaming,Gaming,0
+Baseline,train,Gaming,Music,0
+Baseline,train,Music,Comedy,111
+Baseline,train,Music,Cooking,0
+Baseline,train,Music,Football,0
+Baseline,train,Music,Gaming,0
+Baseline,train,Music,Music,0
+Baseline,test,Comedy,Comedy,48
+Baseline,test,Comedy,Cooking,0
+Baseline,test,Comedy,Football,0
+Baseline,test,Comedy,Gaming,0
+Baseline,test,Comedy,Music,0
+Baseline,test,Cooking,Comedy,48
+Baseline,test,Cooking,Cooking,0
+Baseline,test,Cooking,Football,0
+Baseline,test,Cooking,Gaming,0
+Baseline,test,Cooking,Music,0
+Baseline,test,Football,Comedy,44
+Baseline,test,Football,Cooking,0
+Baseline,test,Football,Football,0
+Baseline,test,Football,Gaming,0
+Baseline,test,Football,Music,0
+Baseline,test,Gaming,Comedy,48
+Baseline,test,Gaming,Cooking,0
+Baseline,test,Gaming,Football,0
+Baseline,test,Gaming,Gaming,0
+Baseline,test,Gaming,Music,0
+Baseline,test,Music,Comedy,39
+Baseline,test,Music,Cooking,0
+Baseline,test,Music,Football,0
+Baseline,test,Music,Gaming,0
+Baseline,test,Music,Music,0
+Words,train,Comedy,Comedy,112
+Words,train,Comedy,Cooking,0
+Words,train,Comedy,Football,0
+Words,train,Comedy,Gaming,0
+Words,train,Comedy,Music,0
+Words,train,Cooking,Comedy,0
+Words,train,Cooking,Cooking,112
+Words,train,Cooking,Football,0
+Words,train,Cooking,Gaming,0
+Words,train,Cooking,Music,0
+Words,train,Football,Comedy,0
+Words,train,Football,Cooking,0
+Words,train,Football,Football,112
+Words,train,Football,Gaming,0
+Words,train,Football,Music,0
+Words,train,Gaming,Comedy,0
+Words,train,Gaming,Cooking,0
+Words,train,Gaming,Football,0
+Words,train,Gaming,Gaming,112
+Words,train,Gaming,Music,0
+Words,train,Music,Comedy,0
+Words,train,Music,Cooking,0
+Words,train,Music,Football,0
+Words,train,Music,Gaming,0
+Words,train,Music,Music,111
+Words,test,Comedy,Comedy,36
+Words,test,Comedy,Cooking,3
+Words,test,Comedy,Football,3
+Words,test,Comedy,Gaming,6
+Words,test,Comedy,Music,0
+Words,test,Cooking,Comedy,1
+Words,test,Cooking,Cooking,46
+Words,test,Cooking,Football,1
+Words,test,Cooking,Gaming,0
+Words,test,Cooking,Music,0
+Words,test,Football,Comedy,0
+Words,test,Football,Cooking,0
+Words,test,Football,Football,44
+Words,test,Football,Gaming,0
+Words,test,Football,Music,0
+Words,test,Gaming,Comedy,3
+Words,test,Gaming,Cooking,1
+Words,test,Gaming,Football,0
+Words,test,Gaming,Gaming,44
+Words,test,Gaming,Music,0
+Words,test,Music,Comedy,0
+Words,test,Music,Cooking,0
+Words,test,Music,Football,0
+Words,test,Music,Gaming,0
+Words,test,Music,Music,39
+Emoji,train,Comedy,Comedy,110
+Emoji,train,Comedy,Cooking,2
+Emoji,train,Comedy,Football,0
+Emoji,train,Comedy,Gaming,0
+Emoji,train,Comedy,Music,0
+Emoji,train,Cooking,Comedy,5
+Emoji,train,Cooking,Cooking,104
+Emoji,train,Cooking,Football,0
+Emoji,train,Cooking,Gaming,3
+Emoji,train,Cooking,Music,0
+Emoji,train,Football,Comedy,1
+Emoji,train,Football,Cooking,0
+Emoji,train,Football,Football,109
+Emoji,train,Football,Gaming,2
+Emoji,train,Football,Music,0
+Emoji,train,Gaming,Comedy,3
+Emoji,train,Gaming,Cooking,3
+Emoji,train,Gaming,Football,1
+Emoji,train,Gaming,Gaming,105
+Emoji,train,Gaming,Music,0
+Emoji,train,Music,Comedy,0
+Emoji,train,Music,Cooking,0
+Emoji,train,Music,Football,0
+Emoji,train,Music,Gaming,1
+Emoji,train,Music,Music,110
+Emoji,test,Comedy,Comedy,33
+Emoji,test,Comedy,Cooking,6
+Emoji,test,Comedy,Football,0
+Emoji,test,Comedy,Gaming,9
+Emoji,test,Comedy,Music,0
+Emoji,test,Cooking,Comedy,1
+Emoji,test,Cooking,Cooking,27
+Emoji,test,Cooking,Football,3
+Emoji,test,Cooking,Gaming,15
+Emoji,test,Cooking,Music,2
+Emoji,test,Football,Comedy,5
+Emoji,test,Football,Cooking,3
+Emoji,test,Football,Football,29
+Emoji,test,Football,Gaming,6
+Emoji,test,Football,Music,1
+Emoji,test,Gaming,Comedy,6
+Emoji,test,Gaming,Cooking,4
+Emoji,test,Gaming,Football,0
+Emoji,test,Gaming,Gaming,27
+Emoji,test,Gaming,Music,11
+Emoji,test,Music,Comedy,0
+Emoji,test,Music,Cooking,2
+Emoji,test,Music,Football,0
+Emoji,test,Music,Gaming,1
+Emoji,test,Music,Music,36
+Words + emoji,train,Comedy,Comedy,112
+Words + emoji,train,Comedy,Cooking,0
+Words + emoji,train,Comedy,Football,0
+Words + emoji,train,Comedy,Gaming,0
+Words + emoji,train,Comedy,Music,0
+Words + emoji,train,Cooking,Comedy,0
+Words + emoji,train,Cooking,Cooking,112
+Words + emoji,train,Cooking,Football,0
+Words + emoji,train,Cooking,Gaming,0
+Words + emoji,train,Cooking,Music,0
+Words + emoji,train,Football,Comedy,0
+Words + emoji,train,Football,Cooking,0
+Words + emoji,train,Football,Football,112
+Words + emoji,train,Football,Gaming,0
+Words + emoji,train,Football,Music,0
+Words + emoji,train,Gaming,Comedy,0
+Words + emoji,train,Gaming,Cooking,0
+Words + emoji,train,Gaming,Football,0
+Words + emoji,train,Gaming,Gaming,112
+Words + emoji,train,Gaming,Music,0
+Words + emoji,train,Music,Comedy,0
+Words + emoji,train,Music,Cooking,0
+Words + emoji,train,Music,Football,0
+Words + emoji,train,Music,Gaming,0
+Words + emoji,train,Music,Music,111
+Words + emoji,test,Comedy,Comedy,40
+Words + emoji,test,Comedy,Cooking,1
+Words + emoji,test,Comedy,Football,0
+Words + emoji,test,Comedy,Gaming,7
+Words + emoji,test,Comedy,Music,0
+Words + emoji,test,Cooking,Comedy,0
+Words + emoji,test,Cooking,Cooking,39
+Words + emoji,test,Cooking,Football,0
+Words + emoji,test,Cooking,Gaming,9
+Words + emoji,test,Cooking,Music,0
+Words + emoji,test,Football,Comedy,3
+Words + emoji,test,Football,Cooking,0
+Words + emoji,test,Football,Football,40
+Words + emoji,test,Football,Gaming,1
+Words + emoji,test,Football,Music,0
+Words + emoji,test,Gaming,Comedy,5
+Words + emoji,test,Gaming,Cooking,2
+Words + emoji,test,Gaming,Football,0
+Words + emoji,test,Gaming,Gaming,33
+Words + emoji,test,Gaming,Music,8
+Words + emoji,test,Music,Comedy,0
+Words + emoji,test,Music,Cooking,0
+Words + emoji,test,Music,Football,0
+Words + emoji,test,Music,Gaming,0
+Words + emoji,test,Music,Music,39
+Logistic,train,Comedy,Comedy,110
+Logistic,train,Comedy,Cooking,0
+Logistic,train,Comedy,Football,1
+Logistic,train,Comedy,Gaming,0
+Logistic,train,Comedy,Music,1
+Logistic,train,Cooking,Comedy,2
+Logistic,train,Cooking,Cooking,110
+Logistic,train,Cooking,Football,0
+Logistic,train,Cooking,Gaming,0
+Logistic,train,Cooking,Music,0
+Logistic,train,Football,Comedy,1
+Logistic,train,Football,Cooking,0
+Logistic,train,Football,Football,111
+Logistic,train,Football,Gaming,0
+Logistic,train,Football,Music,0
+Logistic,train,Gaming,Comedy,1
+Logistic,train,Gaming,Cooking,0
+Logistic,train,Gaming,Football,0
+Logistic,train,Gaming,Gaming,111
+Logistic,train,Gaming,Music,0
+Logistic,train,Music,Comedy,0
+Logistic,train,Music,Cooking,0
+Logistic,train,Music,Football,0
+Logistic,train,Music,Gaming,0
+Logistic,train,Music,Music,111
+Logistic,test,Comedy,Comedy,35
+Logistic,test,Comedy,Cooking,4
+Logistic,test,Comedy,Football,0
+Logistic,test,Comedy,Gaming,9
+Logistic,test,Comedy,Music,0
+Logistic,test,Cooking,Comedy,0
+Logistic,test,Cooking,Cooking,37
+Logistic,test,Cooking,Football,2
+Logistic,test,Cooking,Gaming,9
+Logistic,test,Cooking,Music,0
+Logistic,test,Football,Comedy,3
+Logistic,test,Football,Cooking,2
+Logistic,test,Football,Football,36
+Logistic,test,Football,Gaming,3
+Logistic,test,Football,Music,0
+Logistic,test,Gaming,Comedy,4
+Logistic,test,Gaming,Cooking,2
+Logistic,test,Gaming,Football,0
+Logistic,test,Gaming,Gaming,35
+Logistic,test,Gaming,Music,7
+Logistic,test,Music,Comedy,0
+Logistic,test,Music,Cooking,1
+Logistic,test,Music,Football,0
+Logistic,test,Music,Gaming,1
+Logistic,test,Music,Music,37
+Decision Tree,train,Comedy,Comedy,86
+Decision Tree,train,Comedy,Cooking,19
+Decision Tree,train,Comedy,Football,2
+Decision Tree,train,Comedy,Gaming,4
+Decision Tree,train,Comedy,Music,1
+Decision Tree,train,Cooking,Comedy,12
+Decision Tree,train,Cooking,Cooking,87
+Decision Tree,train,Cooking,Football,2
+Decision Tree,train,Cooking,Gaming,10
+Decision Tree,train,Cooking,Music,1
+Decision Tree,train,Football,Comedy,2
+Decision Tree,train,Football,Cooking,5
+Decision Tree,train,Football,Football,102
+Decision Tree,train,Football,Gaming,3
+Decision Tree,train,Football,Music,0
+Decision Tree,train,Gaming,Comedy,7
+Decision Tree,train,Gaming,Cooking,10
+Decision Tree,train,Gaming,Football,4
+Decision Tree,train,Gaming,Gaming,91
+Decision Tree,train,Gaming,Music,0
+Decision Tree,train,Music,Comedy,2
+Decision Tree,train,Music,Cooking,4
+Decision Tree,train,Music,Football,0
+Decision Tree,train,Music,Gaming,0
+Decision Tree,train,Music,Music,105
+Decision Tree,test,Comedy,Comedy,32
+Decision Tree,test,Comedy,Cooking,3
+Decision Tree,test,Comedy,Football,3
+Decision Tree,test,Comedy,Gaming,10
+Decision Tree,test,Comedy,Music,0
+Decision Tree,test,Cooking,Comedy,0
+Decision Tree,test,Cooking,Cooking,26
+Decision Tree,test,Cooking,Football,5
+Decision Tree,test,Cooking,Gaming,15
+Decision Tree,test,Cooking,Music,2
+Decision Tree,test,Football,Comedy,2
+Decision Tree,test,Football,Cooking,1
+Decision Tree,test,Football,Football,36
+Decision Tree,test,Football,Gaming,4
+Decision Tree,test,Football,Music,1
+Decision Tree,test,Gaming,Comedy,9
+Decision Tree,test,Gaming,Cooking,5
+Decision Tree,test,Gaming,Football,0
+Decision Tree,test,Gaming,Gaming,27
+Decision Tree,test,Gaming,Music,7
+Decision Tree,test,Music,Comedy,2
+Decision Tree,test,Music,Cooking,1
+Decision Tree,test,Music,Football,0
+Decision Tree,test,Music,Gaming,0
+Decision Tree,test,Music,Music,36
+Bagging,train,Comedy,Comedy,100
+Bagging,train,Comedy,Cooking,6
+Bagging,train,Comedy,Football,2
+Bagging,train,Comedy,Gaming,3
+Bagging,train,Comedy,Music,1
+Bagging,train,Cooking,Comedy,7
+Bagging,train,Cooking,Cooking,93
+Bagging,train,Cooking,Football,2
+Bagging,train,Cooking,Gaming,9
+Bagging,train,Cooking,Music,1
+Bagging,train,Football,Comedy,2
+Bagging,train,Football,Cooking,2
+Bagging,train,Football,Football,106
+Bagging,train,Football,Gaming,2
+Bagging,train,Football,Music,0
+Bagging,train,Gaming,Comedy,6
+Bagging,train,Gaming,Cooking,5
+Bagging,train,Gaming,Football,2
+Bagging,train,Gaming,Gaming,99
+Bagging,train,Gaming,Music,0
+Bagging,train,Music,Comedy,2
+Bagging,train,Music,Cooking,0
+Bagging,train,Music,Football,0
+Bagging,train,Music,Gaming,2
+Bagging,train,Music,Music,107
+Bagging,test,Comedy,Comedy,36
+Bagging,test,Comedy,Cooking,1
+Bagging,test,Comedy,Football,1
+Bagging,test,Comedy,Gaming,10
+Bagging,test,Comedy,Music,0
+Bagging,test,Cooking,Comedy,0
+Bagging,test,Cooking,Cooking,27
+Bagging,test,Cooking,Football,4
+Bagging,test,Cooking,Gaming,15
+Bagging,test,Cooking,Music,2
+Bagging,test,Football,Comedy,2
+Bagging,test,Football,Cooking,0
+Bagging,test,Football,Football,37
+Bagging,test,Football,Gaming,5
+Bagging,test,Football,Music,0
+Bagging,test,Gaming,Comedy,9
+Bagging,test,Gaming,Cooking,2
+Bagging,test,Gaming,Football,0
+Bagging,test,Gaming,Gaming,28
+Bagging,test,Gaming,Music,9
+Bagging,test,Music,Comedy,1
+Bagging,test,Music,Cooking,2
+Bagging,test,Music,Football,0
+Bagging,test,Music,Gaming,0
+Bagging,test,Music,Music,36
+Pasting,train,Comedy,Comedy,101
+Pasting,train,Comedy,Cooking,4
+Pasting,train,Comedy,Football,2
+Pasting,train,Comedy,Gaming,4
+Pasting,train,Comedy,Music,1
+Pasting,train,Cooking,Comedy,6
+Pasting,train,Cooking,Cooking,95
+Pasting,train,Cooking,Football,2
+Pasting,train,Cooking,Gaming,8
+Pasting,train,Cooking,Music,1
+Pasting,train,Football,Comedy,3
+Pasting,train,Football,Cooking,2
+Pasting,train,Football,Football,105
+Pasting,train,Football,Gaming,2
+Pasting,train,Football,Music,0
+Pasting,train,Gaming,Comedy,7
+Pasting,train,Gaming,Cooking,5
+Pasting,train,Gaming,Football,4
+Pasting,train,Gaming,Gaming,96
+Pasting,train,Gaming,Music,0
+Pasting,train,Music,Comedy,2
+Pasting,train,Music,Cooking,0
+Pasting,train,Music,Football,0
+Pasting,train,Music,Gaming,3
+Pasting,train,Music,Music,106
+Pasting,test,Comedy,Comedy,34
+Pasting,test,Comedy,Cooking,1
+Pasting,test,Comedy,Football,3
+Pasting,test,Comedy,Gaming,10
+Pasting,test,Comedy,Music,0
+Pasting,test,Cooking,Comedy,0
+Pasting,test,Cooking,Cooking,26
+Pasting,test,Cooking,Football,5
+Pasting,test,Cooking,Gaming,15
+Pasting,test,Cooking,Music,2
+Pasting,test,Football,Comedy,2
+Pasting,test,Football,Cooking,0
+Pasting,test,Football,Football,36
+Pasting,test,Football,Gaming,5
+Pasting,test,Football,Music,1
+Pasting,test,Gaming,Comedy,9
+Pasting,test,Gaming,Cooking,3
+Pasting,test,Gaming,Football,0
+Pasting,test,Gaming,Gaming,29
+Pasting,test,Gaming,Music,7
+Pasting,test,Music,Comedy,1
+Pasting,test,Music,Cooking,2
+Pasting,test,Music,Football,0
+Pasting,test,Music,Gaming,0
+Pasting,test,Music,Music,36
+Random Subspace,train,Comedy,Comedy,108
+Random Subspace,train,Comedy,Cooking,1
+Random Subspace,train,Comedy,Football,1
+Random Subspace,train,Comedy,Gaming,1
+Random Subspace,train,Comedy,Music,1
+Random Subspace,train,Cooking,Comedy,7
+Random Subspace,train,Cooking,Cooking,100
+Random Subspace,train,Cooking,Football,0
+Random Subspace,train,Cooking,Gaming,5
+Random Subspace,train,Cooking,Music,0
+Random Subspace,train,Football,Comedy,2
+Random Subspace,train,Football,Cooking,0
+Random Subspace,train,Football,Football,109
+Random Subspace,train,Football,Gaming,1
+Random Subspace,train,Football,Music,0
+Random Subspace,train,Gaming,Comedy,2
+Random Subspace,train,Gaming,Cooking,0
+Random Subspace,train,Gaming,Football,1
+Random Subspace,train,Gaming,Gaming,109
+Random Subspace,train,Gaming,Music,0
+Random Subspace,train,Music,Comedy,0
+Random Subspace,train,Music,Cooking,0
+Random Subspace,train,Music,Football,0
+Random Subspace,train,Music,Gaming,0
+Random Subspace,train,Music,Music,111
+Random Subspace,test,Comedy,Comedy,35
+Random Subspace,test,Comedy,Cooking,1
+Random Subspace,test,Comedy,Football,2
+Random Subspace,test,Comedy,Gaming,10
+Random Subspace,test,Comedy,Music,0
+Random Subspace,test,Cooking,Comedy,0
+Random Subspace,test,Cooking,Cooking,29
+Random Subspace,test,Cooking,Football,4
+Random Subspace,test,Cooking,Gaming,13
+Random Subspace,test,Cooking,Music,2
+Random Subspace,test,Football,Comedy,3
+Random Subspace,test,Football,Cooking,0
+Random Subspace,test,Football,Football,34
+Random Subspace,test,Football,Gaming,6
+Random Subspace,test,Football,Music,1
+Random Subspace,test,Gaming,Comedy,3
+Random Subspace,test,Gaming,Cooking,2
+Random Subspace,test,Gaming,Football,0
+Random Subspace,test,Gaming,Gaming,36
+Random Subspace,test,Gaming,Music,7
+Random Subspace,test,Music,Comedy,0
+Random Subspace,test,Music,Cooking,1
+Random Subspace,test,Music,Football,0
+Random Subspace,test,Music,Gaming,1
+Random Subspace,test,Music,Music,37
+Random Patches,train,Comedy,Comedy,104
+Random Patches,train,Comedy,Cooking,3
+Random Patches,train,Comedy,Football,2
+Random Patches,train,Comedy,Gaming,2
+Random Patches,train,Comedy,Music,1
+Random Patches,train,Cooking,Comedy,9
+Random Patches,train,Cooking,Cooking,95
+Random Patches,train,Cooking,Football,2
+Random Patches,train,Cooking,Gaming,5
+Random Patches,train,Cooking,Music,1
+Random Patches,train,Football,Comedy,2
+Random Patches,train,Football,Cooking,0
+Random Patches,train,Football,Football,108
+Random Patches,train,Football,Gaming,2
+Random Patches,train,Football,Music,0
+Random Patches,train,Gaming,Comedy,2
+Random Patches,train,Gaming,Cooking,0
+Random Patches,train,Gaming,Football,2
+Random Patches,train,Gaming,Gaming,108
+Random Patches,train,Gaming,Music,0
+Random Patches,train,Music,Comedy,0
+Random Patches,train,Music,Cooking,0
+Random Patches,train,Music,Football,0
+Random Patches,train,Music,Gaming,2
+Random Patches,train,Music,Music,109
+Random Patches,test,Comedy,Comedy,34
+Random Patches,test,Comedy,Cooking,1
+Random Patches,test,Comedy,Football,3
+Random Patches,test,Comedy,Gaming,10
+Random Patches,test,Comedy,Music,0
+Random Patches,test,Cooking,Comedy,0
+Random Patches,test,Cooking,Cooking,27
+Random Patches,test,Cooking,Football,5
+Random Patches,test,Cooking,Gaming,14
+Random Patches,test,Cooking,Music,2
+Random Patches,test,Football,Comedy,2
+Random Patches,test,Football,Cooking,0
+Random Patches,test,Football,Football,35
+Random Patches,test,Football,Gaming,6
+Random Patches,test,Football,Music,1
+Random Patches,test,Gaming,Comedy,5
+Random Patches,test,Gaming,Cooking,2
+Random Patches,test,Gaming,Football,0
+Random Patches,test,Gaming,Gaming,32
+Random Patches,test,Gaming,Music,9
+Random Patches,test,Music,Comedy,0
+Random Patches,test,Music,Cooking,1
+Random Patches,test,Music,Football,0
+Random Patches,test,Music,Gaming,1
+Random Patches,test,Music,Music,37
+Random Forest,train,Comedy,Comedy,107
+Random Forest,train,Comedy,Cooking,2
+Random Forest,train,Comedy,Football,1
+Random Forest,train,Comedy,Gaming,1
+Random Forest,train,Comedy,Music,1
+Random Forest,train,Cooking,Comedy,5
+Random Forest,train,Cooking,Cooking,103
+Random Forest,train,Cooking,Football,0
+Random Forest,train,Cooking,Gaming,4
+Random Forest,train,Cooking,Music,0
+Random Forest,train,Football,Comedy,2
+Random Forest,train,Football,Cooking,0
+Random Forest,train,Football,Football,109
+Random Forest,train,Football,Gaming,1
+Random Forest,train,Football,Music,0
+Random Forest,train,Gaming,Comedy,2
+Random Forest,train,Gaming,Cooking,0
+Random Forest,train,Gaming,Football,1
+Random Forest,train,Gaming,Gaming,109
+Random Forest,train,Gaming,Music,0
+Random Forest,train,Music,Comedy,0
+Random Forest,train,Music,Cooking,0
+Random Forest,train,Music,Football,0
+Random Forest,train,Music,Gaming,1
+Random Forest,train,Music,Music,110
+Random Forest,test,Comedy,Comedy,36
+Random Forest,test,Comedy,Cooking,1
+Random Forest,test,Comedy,Football,0
+Random Forest,test,Comedy,Gaming,11
+Random Forest,test,Comedy,Music,0
+Random Forest,test,Cooking,Comedy,2
+Random Forest,test,Cooking,Cooking,30
+Random Forest,test,Cooking,Football,3
+Random Forest,test,Cooking,Gaming,12
+Random Forest,test,Cooking,Music,1
+Random Forest,test,Football,Comedy,2
+Random Forest,test,Football,Cooking,0
+Random Forest,test,Football,Football,33
+Random Forest,test,Football,Gaming,8
+Random Forest,test,Football,Music,1
+Random Forest,test,Gaming,Comedy,6
+Random Forest,test,Gaming,Cooking,2
+Random Forest,test,Gaming,Football,0
+Random Forest,test,Gaming,Gaming,32
+Random Forest,test,Gaming,Music,8
+Random Forest,test,Music,Comedy,1
+Random Forest,test,Music,Cooking,2
+Random Forest,test,Music,Football,0
+Random Forest,test,Music,Gaming,0
+Random Forest,test,Music,Music,36
+Extra Trees,train,Comedy,Comedy,108
+Extra Trees,train,Comedy,Cooking,2
+Extra Trees,train,Comedy,Football,1
+Extra Trees,train,Comedy,Gaming,0
+Extra Trees,train,Comedy,Music,1
+Extra Trees,train,Cooking,Comedy,7
+Extra Trees,train,Cooking,Cooking,103
+Extra Trees,train,Cooking,Football,0
+Extra Trees,train,Cooking,Gaming,2
+Extra Trees,train,Cooking,Music,0
+Extra Trees,train,Football,Comedy,1
+Extra Trees,train,Football,Cooking,0
+Extra Trees,train,Football,Football,110
+Extra Trees,train,Football,Gaming,1
+Extra Trees,train,Football,Music,0
+Extra Trees,train,Gaming,Comedy,2
+Extra Trees,train,Gaming,Cooking,1
+Extra Trees,train,Gaming,Football,1
+Extra Trees,train,Gaming,Gaming,108
+Extra Trees,train,Gaming,Music,0
+Extra Trees,train,Music,Comedy,0
+Extra Trees,train,Music,Cooking,0
+Extra Trees,train,Music,Football,0
+Extra Trees,train,Music,Gaming,1
+Extra Trees,train,Music,Music,110
+Extra Trees,test,Comedy,Comedy,38
+Extra Trees,test,Comedy,Cooking,1
+Extra Trees,test,Comedy,Football,2
+Extra Trees,test,Comedy,Gaming,7
+Extra Trees,test,Comedy,Music,0
+Extra Trees,test,Cooking,Comedy,1
+Extra Trees,test,Cooking,Cooking,29
+Extra Trees,test,Cooking,Football,1
+Extra Trees,test,Cooking,Gaming,15
+Extra Trees,test,Cooking,Music,2
+Extra Trees,test,Football,Comedy,2
+Extra Trees,test,Football,Cooking,0
+Extra Trees,test,Football,Football,36
+Extra Trees,test,Football,Gaming,6
+Extra Trees,test,Football,Music,0
+Extra Trees,test,Gaming,Comedy,6
+Extra Trees,test,Gaming,Cooking,1
+Extra Trees,test,Gaming,Football,0
+Extra Trees,test,Gaming,Gaming,34
+Extra Trees,test,Gaming,Music,7
+Extra Trees,test,Music,Comedy,2
+Extra Trees,test,Music,Cooking,0
+Extra Trees,test,Music,Football,0
+Extra Trees,test,Music,Gaming,0
+Extra Trees,test,Music,Music,37
+AdaBoost,train,Comedy,Comedy,93
+AdaBoost,train,Comedy,Cooking,11
+AdaBoost,train,Comedy,Football,2
+AdaBoost,train,Comedy,Gaming,5
+AdaBoost,train,Comedy,Music,1
+AdaBoost,train,Cooking,Comedy,14
+AdaBoost,train,Cooking,Cooking,83
+AdaBoost,train,Cooking,Football,2
+AdaBoost,train,Cooking,Gaming,13
+AdaBoost,train,Cooking,Music,0
+AdaBoost,train,Football,Comedy,2
+AdaBoost,train,Football,Cooking,0
+AdaBoost,train,Football,Football,108
+AdaBoost,train,Football,Gaming,2
+AdaBoost,train,Football,Music,0
+AdaBoost,train,Gaming,Comedy,3
+AdaBoost,train,Gaming,Cooking,4
+AdaBoost,train,Gaming,Football,6
+AdaBoost,train,Gaming,Gaming,99
+AdaBoost,train,Gaming,Music,0
+AdaBoost,train,Music,Comedy,1
+AdaBoost,train,Music,Cooking,0
+AdaBoost,train,Music,Football,0
+AdaBoost,train,Music,Gaming,4
+AdaBoost,train,Music,Music,106
+AdaBoost,test,Comedy,Comedy,33
+AdaBoost,test,Comedy,Cooking,4
+AdaBoost,test,Comedy,Football,0
+AdaBoost,test,Comedy,Gaming,11
+AdaBoost,test,Comedy,Music,0
+AdaBoost,test,Cooking,Comedy,0
+AdaBoost,test,Cooking,Cooking,29
+AdaBoost,test,Cooking,Football,5
+AdaBoost,test,Cooking,Gaming,14
+AdaBoost,test,Cooking,Music,0
+AdaBoost,test,Football,Comedy,2
+AdaBoost,test,Football,Cooking,1
+AdaBoost,test,Football,Football,36
+AdaBoost,test,Football,Gaming,5
+AdaBoost,test,Football,Music,0
+AdaBoost,test,Gaming,Comedy,4
+AdaBoost,test,Gaming,Cooking,3
+AdaBoost,test,Gaming,Football,0
+AdaBoost,test,Gaming,Gaming,34
+AdaBoost,test,Gaming,Music,7
+AdaBoost,test,Music,Comedy,1
+AdaBoost,test,Music,Cooking,2
+AdaBoost,test,Music,Football,0
+AdaBoost,test,Music,Gaming,1
+AdaBoost,test,Music,Music,35
+Gradient Boosting,train,Comedy,Comedy,108
+Gradient Boosting,train,Comedy,Cooking,2
+Gradient Boosting,train,Comedy,Football,1
+Gradient Boosting,train,Comedy,Gaming,0
+Gradient Boosting,train,Comedy,Music,1
+Gradient Boosting,train,Cooking,Comedy,3
+Gradient Boosting,train,Cooking,Cooking,109
+Gradient Boosting,train,Cooking,Football,0
+Gradient Boosting,train,Cooking,Gaming,0
+Gradient Boosting,train,Cooking,Music,0
+Gradient Boosting,train,Football,Comedy,0
+Gradient Boosting,train,Football,Cooking,0
+Gradient Boosting,train,Football,Football,112
+Gradient Boosting,train,Football,Gaming,0
+Gradient Boosting,train,Football,Music,0
+Gradient Boosting,train,Gaming,Comedy,1
+Gradient Boosting,train,Gaming,Cooking,0
+Gradient Boosting,train,Gaming,Football,0
+Gradient Boosting,train,Gaming,Gaming,111
+Gradient Boosting,train,Gaming,Music,0
+Gradient Boosting,train,Music,Comedy,0
+Gradient Boosting,train,Music,Cooking,0
+Gradient Boosting,train,Music,Football,0
+Gradient Boosting,train,Music,Gaming,0
+Gradient Boosting,train,Music,Music,111
+Gradient Boosting,test,Comedy,Comedy,39
+Gradient Boosting,test,Comedy,Cooking,1
+Gradient Boosting,test,Comedy,Football,0
+Gradient Boosting,test,Comedy,Gaming,8
+Gradient Boosting,test,Comedy,Music,0
+Gradient Boosting,test,Cooking,Comedy,0
+Gradient Boosting,test,Cooking,Cooking,31
+Gradient Boosting,test,Cooking,Football,4
+Gradient Boosting,test,Cooking,Gaming,11
+Gradient Boosting,test,Cooking,Music,2
+Gradient Boosting,test,Football,Comedy,4
+Gradient Boosting,test,Football,Cooking,0
+Gradient Boosting,test,Football,Football,36
+Gradient Boosting,test,Football,Gaming,4
+Gradient Boosting,test,Football,Music,0
+Gradient Boosting,test,Gaming,Comedy,5
+Gradient Boosting,test,Gaming,Cooking,1
+Gradient Boosting,test,Gaming,Football,0
+Gradient Boosting,test,Gaming,Gaming,33
+Gradient Boosting,test,Gaming,Music,9
+Gradient Boosting,test,Music,Comedy,1
+Gradient Boosting,test,Music,Cooking,2
+Gradient Boosting,test,Music,Football,0
+Gradient Boosting,test,Music,Gaming,0
+Gradient Boosting,test,Music,Music,36
+HistGradientBoosting,train,Comedy,Comedy,112
+HistGradientBoosting,train,Comedy,Cooking,0
+HistGradientBoosting,train,Comedy,Football,0
+HistGradientBoosting,train,Comedy,Gaming,0
+HistGradientBoosting,train,Comedy,Music,0
+HistGradientBoosting,train,Cooking,Comedy,0
+HistGradientBoosting,train,Cooking,Cooking,112
+HistGradientBoosting,train,Cooking,Football,0
+HistGradientBoosting,train,Cooking,Gaming,0
+HistGradientBoosting,train,Cooking,Music,0
+HistGradientBoosting,train,Football,Comedy,0
+HistGradientBoosting,train,Football,Cooking,0
+HistGradientBoosting,train,Football,Football,112
+HistGradientBoosting,train,Football,Gaming,0
+HistGradientBoosting,train,Football,Music,0
+HistGradientBoosting,train,Gaming,Comedy,0
+HistGradientBoosting,train,Gaming,Cooking,0
+HistGradientBoosting,train,Gaming,Football,0
+HistGradientBoosting,train,Gaming,Gaming,112
+HistGradientBoosting,train,Gaming,Music,0
+HistGradientBoosting,train,Music,Comedy,0
+HistGradientBoosting,train,Music,Cooking,0
+HistGradientBoosting,train,Music,Football,0
+HistGradientBoosting,train,Music,Gaming,0
+HistGradientBoosting,train,Music,Music,111
+HistGradientBoosting,test,Comedy,Comedy,39
+HistGradientBoosting,test,Comedy,Cooking,1
+HistGradientBoosting,test,Comedy,Football,1
+HistGradientBoosting,test,Comedy,Gaming,7
+HistGradientBoosting,test,Comedy,Music,0
+HistGradientBoosting,test,Cooking,Comedy,0
+HistGradientBoosting,test,Cooking,Cooking,33
+HistGradientBoosting,test,Cooking,Football,3
+HistGradientBoosting,test,Cooking,Gaming,10
+HistGradientBoosting,test,Cooking,Music,2
+HistGradientBoosting,test,Football,Comedy,3
+HistGradientBoosting,test,Football,Cooking,1
+HistGradientBoosting,test,Football,Football,34
+HistGradientBoosting,test,Football,Gaming,6
+HistGradientBoosting,test,Football,Music,0
+HistGradientBoosting,test,Gaming,Comedy,5
+HistGradientBoosting,test,Gaming,Cooking,1
+HistGradientBoosting,test,Gaming,Football,0
+HistGradientBoosting,test,Gaming,Gaming,32
+HistGradientBoosting,test,Gaming,Music,10
+HistGradientBoosting,test,Music,Comedy,1
+HistGradientBoosting,test,Music,Cooking,1
+HistGradientBoosting,test,Music,Football,0
+HistGradientBoosting,test,Music,Gaming,0
+HistGradientBoosting,test,Music,Music,37
+XGBoost,train,Comedy,Comedy,109
+XGBoost,train,Comedy,Cooking,1
+XGBoost,train,Comedy,Football,1
+XGBoost,train,Comedy,Gaming,0
+XGBoost,train,Comedy,Music,1
+XGBoost,train,Cooking,Comedy,1
+XGBoost,train,Cooking,Cooking,111
+XGBoost,train,Cooking,Football,0
+XGBoost,train,Cooking,Gaming,0
+XGBoost,train,Cooking,Music,0
+XGBoost,train,Football,Comedy,0
+XGBoost,train,Football,Cooking,0
+XGBoost,train,Football,Football,112
+XGBoost,train,Football,Gaming,0
+XGBoost,train,Football,Music,0
+XGBoost,train,Gaming,Comedy,0
+XGBoost,train,Gaming,Cooking,0
+XGBoost,train,Gaming,Football,0
+XGBoost,train,Gaming,Gaming,112
+XGBoost,train,Gaming,Music,0
+XGBoost,train,Music,Comedy,0
+XGBoost,train,Music,Cooking,0
+XGBoost,train,Music,Football,0
+XGBoost,train,Music,Gaming,0
+XGBoost,train,Music,Music,111
+XGBoost,test,Comedy,Comedy,38
+XGBoost,test,Comedy,Cooking,1
+XGBoost,test,Comedy,Football,1
+XGBoost,test,Comedy,Gaming,8
+XGBoost,test,Comedy,Music,0
+XGBoost,test,Cooking,Comedy,1
+XGBoost,test,Cooking,Cooking,32
+XGBoost,test,Cooking,Football,2
+XGBoost,test,Cooking,Gaming,11
+XGBoost,test,Cooking,Music,2
+XGBoost,test,Football,Comedy,2
+XGBoost,test,Football,Cooking,1
+XGBoost,test,Football,Football,37
+XGBoost,test,Football,Gaming,4
+XGBoost,test,Football,Music,0
+XGBoost,test,Gaming,Comedy,5
+XGBoost,test,Gaming,Cooking,3
+XGBoost,test,Gaming,Football,0
+XGBoost,test,Gaming,Gaming,31
+XGBoost,test,Gaming,Music,9
+XGBoost,test,Music,Comedy,1
+XGBoost,test,Music,Cooking,1
+XGBoost,test,Music,Football,0
+XGBoost,test,Music,Gaming,1
+XGBoost,test,Music,Music,36
+LightGBM,train,Comedy,Comedy,111
+LightGBM,train,Comedy,Cooking,0
+LightGBM,train,Comedy,Football,0
+LightGBM,train,Comedy,Gaming,0
+LightGBM,train,Comedy,Music,1
+LightGBM,train,Cooking,Comedy,0
+LightGBM,train,Cooking,Cooking,112
+LightGBM,train,Cooking,Football,0
+LightGBM,train,Cooking,Gaming,0
+LightGBM,train,Cooking,Music,0
+LightGBM,train,Football,Comedy,0
+LightGBM,train,Football,Cooking,0
+LightGBM,train,Football,Football,112
+LightGBM,train,Football,Gaming,0
+LightGBM,train,Football,Music,0
+LightGBM,train,Gaming,Comedy,0
+LightGBM,train,Gaming,Cooking,0
+LightGBM,train,Gaming,Football,0
+LightGBM,train,Gaming,Gaming,112
+LightGBM,train,Gaming,Music,0
+LightGBM,train,Music,Comedy,0
+LightGBM,train,Music,Cooking,0
+LightGBM,train,Music,Football,0
+LightGBM,train,Music,Gaming,0
+LightGBM,train,Music,Music,111
+LightGBM,test,Comedy,Comedy,38
+LightGBM,test,Comedy,Cooking,1
+LightGBM,test,Comedy,Football,1
+LightGBM,test,Comedy,Gaming,8
+LightGBM,test,Comedy,Music,0
+LightGBM,test,Cooking,Comedy,1
+LightGBM,test,Cooking,Cooking,35
+LightGBM,test,Cooking,Football,1
+LightGBM,test,Cooking,Gaming,9
+LightGBM,test,Cooking,Music,2
+LightGBM,test,Football,Comedy,2
+LightGBM,test,Football,Cooking,0
+LightGBM,test,Football,Football,38
+LightGBM,test,Football,Gaming,4
+LightGBM,test,Football,Music,0
+LightGBM,test,Gaming,Comedy,6
+LightGBM,test,Gaming,Cooking,2
+LightGBM,test,Gaming,Football,1
+LightGBM,test,Gaming,Gaming,29
+LightGBM,test,Gaming,Music,10
+LightGBM,test,Music,Comedy,1
+LightGBM,test,Music,Cooking,1
+LightGBM,test,Music,Football,0
+LightGBM,test,Music,Gaming,0
+LightGBM,test,Music,Music,37
+CatBoost,train,Comedy,Comedy,106
+CatBoost,train,Comedy,Cooking,2
+CatBoost,train,Comedy,Football,2
+CatBoost,train,Comedy,Gaming,1
+CatBoost,train,Comedy,Music,1
+CatBoost,train,Cooking,Comedy,5
+CatBoost,train,Cooking,Cooking,103
+CatBoost,train,Cooking,Football,0
+CatBoost,train,Cooking,Gaming,4
+CatBoost,train,Cooking,Music,0
+CatBoost,train,Football,Comedy,1
+CatBoost,train,Football,Cooking,0
+CatBoost,train,Football,Football,109
+CatBoost,train,Football,Gaming,2
+CatBoost,train,Football,Music,0
+CatBoost,train,Gaming,Comedy,3
+CatBoost,train,Gaming,Cooking,1
+CatBoost,train,Gaming,Football,2
+CatBoost,train,Gaming,Gaming,106
+CatBoost,train,Gaming,Music,0
+CatBoost,train,Music,Comedy,1
+CatBoost,train,Music,Cooking,0
+CatBoost,train,Music,Football,0
+CatBoost,train,Music,Gaming,1
+CatBoost,train,Music,Music,109
+CatBoost,test,Comedy,Comedy,36
+CatBoost,test,Comedy,Cooking,1
+CatBoost,test,Comedy,Football,0
+CatBoost,test,Comedy,Gaming,10
+CatBoost,test,Comedy,Music,1
+CatBoost,test,Cooking,Comedy,1
+CatBoost,test,Cooking,Cooking,28
+CatBoost,test,Cooking,Football,4
+CatBoost,test,Cooking,Gaming,13
+CatBoost,test,Cooking,Music,2
+CatBoost,test,Football,Comedy,2
+CatBoost,test,Football,Cooking,0
+CatBoost,test,Football,Football,37
+CatBoost,test,Football,Gaming,5
+CatBoost,test,Football,Music,0
+CatBoost,test,Gaming,Comedy,5
+CatBoost,test,Gaming,Cooking,1
+CatBoost,test,Gaming,Football,0
+CatBoost,test,Gaming,Gaming,30
+CatBoost,test,Gaming,Music,12
+CatBoost,test,Music,Comedy,1
+CatBoost,test,Music,Cooking,1
+CatBoost,test,Music,Football,0
+CatBoost,test,Music,Gaming,0
+CatBoost,test,Music,Music,37
+Soft Voting,train,Comedy,Comedy,109
+Soft Voting,train,Comedy,Cooking,1
+Soft Voting,train,Comedy,Football,1
+Soft Voting,train,Comedy,Gaming,0
+Soft Voting,train,Comedy,Music,1
+Soft Voting,train,Cooking,Comedy,2
+Soft Voting,train,Cooking,Cooking,110
+Soft Voting,train,Cooking,Football,0
+Soft Voting,train,Cooking,Gaming,0
+Soft Voting,train,Cooking,Music,0
+Soft Voting,train,Football,Comedy,0
+Soft Voting,train,Football,Cooking,0
+Soft Voting,train,Football,Football,112
+Soft Voting,train,Football,Gaming,0
+Soft Voting,train,Football,Music,0
+Soft Voting,train,Gaming,Comedy,1
+Soft Voting,train,Gaming,Cooking,0
+Soft Voting,train,Gaming,Football,0
+Soft Voting,train,Gaming,Gaming,111
+Soft Voting,train,Gaming,Music,0
+Soft Voting,train,Music,Comedy,0
+Soft Voting,train,Music,Cooking,0
+Soft Voting,train,Music,Football,0
+Soft Voting,train,Music,Gaming,0
+Soft Voting,train,Music,Music,111
+Soft Voting,test,Comedy,Comedy,37
+Soft Voting,test,Comedy,Cooking,1
+Soft Voting,test,Comedy,Football,0
+Soft Voting,test,Comedy,Gaming,10
+Soft Voting,test,Comedy,Music,0
+Soft Voting,test,Cooking,Comedy,1
+Soft Voting,test,Cooking,Cooking,32
+Soft Voting,test,Cooking,Football,2
+Soft Voting,test,Cooking,Gaming,13
+Soft Voting,test,Cooking,Music,0
+Soft Voting,test,Football,Comedy,2
+Soft Voting,test,Football,Cooking,1
+Soft Voting,test,Football,Football,37
+Soft Voting,test,Football,Gaming,4
+Soft Voting,test,Football,Music,0
+Soft Voting,test,Gaming,Comedy,5
+Soft Voting,test,Gaming,Cooking,1
+Soft Voting,test,Gaming,Football,0
+Soft Voting,test,Gaming,Gaming,33
+Soft Voting,test,Gaming,Music,9
+Soft Voting,test,Music,Comedy,1
+Soft Voting,test,Music,Cooking,1
+Soft Voting,test,Music,Football,0
+Soft Voting,test,Music,Gaming,0
+Soft Voting,test,Music,Music,37
+Hard Voting,train,Comedy,Comedy,109
+Hard Voting,train,Comedy,Cooking,1
+Hard Voting,train,Comedy,Football,1
+Hard Voting,train,Comedy,Gaming,0
+Hard Voting,train,Comedy,Music,1
+Hard Voting,train,Cooking,Comedy,4
+Hard Voting,train,Cooking,Cooking,106
+Hard Voting,train,Cooking,Football,0
+Hard Voting,train,Cooking,Gaming,2
+Hard Voting,train,Cooking,Music,0
+Hard Voting,train,Football,Comedy,1
+Hard Voting,train,Football,Cooking,0
+Hard Voting,train,Football,Football,110
+Hard Voting,train,Football,Gaming,1
+Hard Voting,train,Football,Music,0
+Hard Voting,train,Gaming,Comedy,2
+Hard Voting,train,Gaming,Cooking,0
+Hard Voting,train,Gaming,Football,0
+Hard Voting,train,Gaming,Gaming,110
+Hard Voting,train,Gaming,Music,0
+Hard Voting,train,Music,Comedy,0
+Hard Voting,train,Music,Cooking,0
+Hard Voting,train,Music,Football,0
+Hard Voting,train,Music,Gaming,1
+Hard Voting,train,Music,Music,110
+Hard Voting,test,Comedy,Comedy,37
+Hard Voting,test,Comedy,Cooking,1
+Hard Voting,test,Comedy,Football,0
+Hard Voting,test,Comedy,Gaming,10
+Hard Voting,test,Comedy,Music,0
+Hard Voting,test,Cooking,Comedy,1
+Hard Voting,test,Cooking,Cooking,30
+Hard Voting,test,Cooking,Football,2
+Hard Voting,test,Cooking,Gaming,13
+Hard Voting,test,Cooking,Music,2
+Hard Voting,test,Football,Comedy,2
+Hard Voting,test,Football,Cooking,0
+Hard Voting,test,Football,Football,37
+Hard Voting,test,Football,Gaming,5
+Hard Voting,test,Football,Music,0
+Hard Voting,test,Gaming,Comedy,5
+Hard Voting,test,Gaming,Cooking,1
+Hard Voting,test,Gaming,Football,0
+Hard Voting,test,Gaming,Gaming,34
+Hard Voting,test,Gaming,Music,8
+Hard Voting,test,Music,Comedy,1
+Hard Voting,test,Music,Cooking,1
+Hard Voting,test,Music,Football,0
+Hard Voting,test,Music,Gaming,1
+Hard Voting,test,Music,Music,36
+Stacking,train,Comedy,Comedy,110
+Stacking,train,Comedy,Cooking,0
+Stacking,train,Comedy,Football,1
+Stacking,train,Comedy,Gaming,0
+Stacking,train,Comedy,Music,1
+Stacking,train,Cooking,Comedy,2
+Stacking,train,Cooking,Cooking,110
+Stacking,train,Cooking,Football,0
+Stacking,train,Cooking,Gaming,0
+Stacking,train,Cooking,Music,0
+Stacking,train,Football,Comedy,1
+Stacking,train,Football,Cooking,0
+Stacking,train,Football,Football,111
+Stacking,train,Football,Gaming,0
+Stacking,train,Football,Music,0
+Stacking,train,Gaming,Comedy,0
+Stacking,train,Gaming,Cooking,0
+Stacking,train,Gaming,Football,0
+Stacking,train,Gaming,Gaming,112
+Stacking,train,Gaming,Music,0
+Stacking,train,Music,Comedy,0
+Stacking,train,Music,Cooking,0
+Stacking,train,Music,Football,0
+Stacking,train,Music,Gaming,0
+Stacking,train,Music,Music,111
+Stacking,test,Comedy,Comedy,37
+Stacking,test,Comedy,Cooking,2
+Stacking,test,Comedy,Football,0
+Stacking,test,Comedy,Gaming,9
+Stacking,test,Comedy,Music,0
+Stacking,test,Cooking,Comedy,1
+Stacking,test,Cooking,Cooking,36
+Stacking,test,Cooking,Football,2
+Stacking,test,Cooking,Gaming,9
+Stacking,test,Cooking,Music,0
+Stacking,test,Football,Comedy,2
+Stacking,test,Football,Cooking,3
+Stacking,test,Football,Football,36
+Stacking,test,Football,Gaming,3
+Stacking,test,Football,Music,0
+Stacking,test,Gaming,Comedy,4
+Stacking,test,Gaming,Cooking,2
+Stacking,test,Gaming,Football,0
+Stacking,test,Gaming,Gaming,35
+Stacking,test,Gaming,Music,7
+Stacking,test,Music,Comedy,2
+Stacking,test,Music,Cooking,0
+Stacking,test,Music,Football,0
+Stacking,test,Music,Gaming,1
+Stacking,test,Music,Music,36
